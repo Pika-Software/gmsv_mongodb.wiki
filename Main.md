@@ -1,4 +1,4 @@
-# Welcome to the gmsv_mongodb wiki!
+# Welcome to the Garry's Mod MongoDB Module wiki!
 
 ## How to install
 
