@@ -1,1 +1,2 @@
-* Welcome
+### Getting started
+* [Welcome](wiki)
