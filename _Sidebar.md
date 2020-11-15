@@ -1,5 +1,5 @@
 ### Getting started
-* [Home]()
+* [Home](Home)
 * [How to install](How-to-install)
 ### API
 ### Advanced
